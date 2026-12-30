@@ -1,0 +1,11 @@
+{
+  "campaign_name": "Operation Heard the News",
+  "book_title": "Under Blue Over Green",
+  "amazon_url": "PASTE_VERIFIED_AMAZON_BOOK_URL_HERE",
+  "book_message": "Read Under Blue Over Green on Amazon: {amazon_url}",
+  "opener": "Heard the news?",
+  "daily_message_budget": 25,
+  "max_contacts_per_cycle": 5,
+  "dry_run": true,
+  "database": "agent_state.sqlite3"
+}
