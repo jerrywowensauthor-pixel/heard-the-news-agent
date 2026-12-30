@@ -1,7 +1,7 @@
 {
   "campaign_name": "Operation Heard the News",
   "book_title": "Under Blue Over Green",
-  "amazon_url": "PASTE_VERIFIED_AMAZON_BOOK_URL_HERE",
+  "amazon_url": "https://a.co/d/02pZQOYM","
   "book_message": "Read Under Blue Over Green on Amazon: {amazon_url}",
   "opener": "Heard the news?",
   "daily_message_budget": 25,
